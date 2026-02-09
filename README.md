@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi there 👋, I'm Sandeep!
 
-<!--
-**Sandeep-cloud331/Sandeep-cloud331** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 A passionate **Java & Web Developer** who loves learning, building, and improving every day.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+- 🌱 Currently learning **Java, Data Structures, and React**
+- 💻 Interested in **Backend Development & Problem Solving**
+- 🔍 Exploring **Open Source Contributions**
+- 🎯 Goal: Become a strong **Software Engineer**
+
+---
+
+## 🛠️ Tech Stack
+**Languages**
+- Java
+- JavaScript
+- HTML & CSS
+
+**Frameworks & Libraries**
+- React (Basics)
+- Java 8 Features (Streams, Lambdas)
+
+**Tools**
+- Git & GitHub
+- VS Code
+- Eclipse
+- MySQL
+
+---
+
+## 📚 Currently Learning
+- Advanced Java Concepts
+- Data Structures & Algorithms
+- React Projects
+- Clean Code & Best Practices
+
+---
+
+## 📈 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sandeep-cloud331&show_icons=true&theme=default)
+
+---
+
+## 🤝 Connect With Me
+- 💼 LinkedIn: *([add your link here](https://www.linkedin.com/in/sandeep-chahar-a0620024a/)*
+- 📧 Email: *(sandeepcahahr@gmail.com)*
+
+---
+
+⭐ **Fun Fact:** I believe consistency beats talent 💪  
+Thanks for visiting my profile!
+
